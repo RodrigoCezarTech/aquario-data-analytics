@@ -2,52 +2,84 @@
 
 **Estudo de caso acadêmico simulado** | Python • Pandas • Estatística • Visualização de Dados
 
-Investigação sobre a relação entre qualidade da água, temperatura, oxigênio dissolvido, visitação, ruído e bem-estar animal em quatro recintos aquáticos. Projeto educacional desenvolvido em equipe por Rodrigo e Danilo. **Não representa auditoria contratada ou dados reais de um aquário.**
+Este projeto investiga a relação entre qualidade da água, temperatura, oxigênio dissolvido, visitação, ruído e bem-estar animal em quatro recintos aquáticos. O objetivo é aplicar análise exploratória de dados, estatística e visualização para apoiar a tomada de decisão.
 
-## Principais achados
+> **Importante:** este é um **estudo de caso acadêmico simulado**. Não representa uma auditoria contratada nem dados reais de uma instituição específica.
 
-| Relação | Correlação de Pearson |
+## 🎥 Vídeo de apresentação
+
+- [Assistir ao vídeo da apresentação](apresentacao/Video_Aquario_Municipal.mp4)
+
+## 📄 Relatório executivo
+
+- [Abrir relatório em PDF](relatorio/Relatorio_Executivo_Aquario.pdf)
+
+## 📊 Principais resultados
+
+| Relação analisada | Correlação de Pearson |
 |---|---:|
-| Temperatura × oxigênio dissolvido (TQ-01) | −0,932 |
-| Visitantes × ruído médio | +0,990 |
-| Visitantes × receita | +0,996 |
+| Temperatura × Oxigênio dissolvido (TQ-01) | -0,932 |
+| Visitantes × Ruído médio | +0,990 |
+| Visitantes × Receita | +0,996 |
 
-A associação entre aquecimento e redução de oxigênio apoia a investigação das condições de refrigeração e aeração. Visitação e ruído também apresentam forte associação. **Correlação não demonstra causalidade nem comprova falha de um chiller.**
+A associação entre aquecimento e redução do oxigênio reforça a prioridade de investigar refrigeração e aeração. A relação entre visitação e ruído também é forte e pode representar um fator agravante de estresse.
 
-## Ferramentas e competências
+## 🖼️ Gráficos do projeto
 
-- Python, Pandas, NumPy, Matplotlib, Seaborn e Google Colab
-- Importação CSV e JSON, `.describe()`, `.cov()`, `.corr()`
-- Gráfico de calor, dispersão e regressão, comparação por dia da semana e boxplot
-- Interpretação de indicadores e recomendações operacionais
+### 1) Heatmap de correlação
+![Heatmap de correlação](graficos/01_heatmap_correlacao.png)
 
-## Arquivos
+### 2) Temperatura x Oxigênio dissolvido
+![Temperatura x Oxigênio](graficos/02_temperatura_oxigenio.png)
 
-- [Notebook Python](notebooks/Auditoria_Aquario_Python.ipynb) — análise exploratória e gráficos.
-- [requirements.txt](requirements.txt) — dependências de execução.
+### 3) Impacto da visitação no ruído acústico
+![Visitantes x Ruído](graficos/03_visitantes_ruido.png)
 
-## Dados e reprodução
+### 4) Boxplot de oxigênio por recinto
+![Boxplot de Oxigênio](graficos/04_boxplot_oxigenio.png)
 
-O material acadêmico original disponibiliza quatro bases: `qualidade_agua.csv`, `visitacao_diaria.csv`, `tanques_recintos.json` e `ocorrencias_veterinarias.json`.
+## 🧠 Tecnologias utilizadas
 
-**Fonte e créditos:** [Case Aquário — Prof. Luyz Chiavini](https://github.com/ChiaviniK/case-aquario-dados).
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+- Jupyter Notebook / Google Colab
 
-Os dados são obtidos diretamente do repositório de origem durante a execução do notebook. Evitamos republicar as bases e o template do professor enquanto não houver confirmação dos termos de redistribuição.
+## 📁 Estrutura do projeto
 
-Abra o notebook no Google Colab ou use Jupyter e instale as dependências:
+```text
+aquario-data-analytics/
+├── README.md
+├── notebooks/
+│   └── Auditoria_Aquario_Python.ipynb
+├── graficos/
+│   ├── 01_heatmap_correlacao.png
+│   ├── 02_temperatura_oxigenio.png
+│   ├── 03_visitantes_ruido.png
+│   └── 04_boxplot_oxigenio.png
+├── apresentacao/
+│   └── Video_Aquario_Municipal.mp4
+├── relatorio/
+│   └── Relatorio_Executivo_Aquario.pdf
+├── requirements.txt
+└── .gitignore
+```
+
+## ▶️ Como executar
+
+1. Crie um ambiente Python ou abra no Google Colab.
+2. Instale as dependências:
 
 ```bash
 pip install -r requirements.txt
 ```
 
-Depois execute todas as células. Os gráficos são gerados com as medições de origem.
+3. Abra o notebook em `notebooks/Auditoria_Aquario_Python.ipynb`.
 
-## Recomendações operacionais
+## 👨‍💻 Autoria
 
-1. Avaliar capacidade e redundância de refrigeração, com verificação dos logs dos chillers.
-2. Monitorar continuamente oxigênio e adotar aeração suplementar orientada por limites por recinto.
-3. Reduzir ruído e distribuir o fluxo de visitantes sem interromper integralmente a operação.
+Projeto desenvolvido por **RodrigoCezarTech** e equipe, com foco em portfólio de análise de dados.
 
-## Sobre
-
-Portfólio de [RodrigoCezarTech](https://github.com/RodrigoCezarTech), com foco em análise de dados e comunicação de resultados.
+GitHub: https://github.com/RodrigoCezarTech
