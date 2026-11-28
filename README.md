@@ -56,7 +56,7 @@ O documento está disponibilizado em formato Word para consulta. Uma versão PDF
 
 O notebook busca os arquivos originais diretamente da fonte educacional, sem duplicar as bases neste repositório.
 
-**Como executar:** abra o notebook no Google Colab e execute as células em ordem. Para uso local, instale as dependências com `pip install -r requirements.txt`.
+**Como executar:** abra o notebook no Google Colab e escolha **Ambiente de execução → Executar tudo**. O notebook carrega automaticamente as quatro bases diretamente do repositório original do professor (é necessário acesso à internet). Se os quatro arquivos estiverem na pasta local `dados/` ou na pasta de execução, eles serão utilizados em vez dos URLs. Para uso local, instale as dependências com `pip install -r requirements.txt`.
 
 ## 🗂️ Estrutura do repositório
 
