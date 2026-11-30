@@ -62,9 +62,9 @@ As marcas vermelhas indicam os **limites mínimos biológicos específicos** de 
 
 ## 📋 Relatório técnico
 
-[📄 Consultar o relatório executivo em Word (DOCX)](relatorio/Relatorio_Executivo_Aquario.docx)
+[📄 Abrir o relatório executivo em PDF](relatorio/Relatorio_Executivo_Aquario.pdf)
 
-O repositório disponibiliza o relatório em Word. A **versão revisada em PDF, com formatação acadêmica Arial 12 e gráficos comentados**, foi produzida separadamente e ainda **não está publicada neste repositório**.
+O repositório contém o relatório executivo em PDF. Uma **versão de apresentação revisada, com fonte Arial 12, formatação acadêmica e gráficos comentados**, também foi preparada, mas ainda não substituiu o PDF existente no GitHub.
 
 ## 🧪 Notebook e metodologia
 
@@ -95,7 +95,7 @@ aquario-data-analytics/
 ├── apresentacao/
 │   └── Video_Aquario_Municipal.mp4
 ├── relatorio/
-│   └── Relatorio_Executivo_Aquario.docx
+│   └── Relatorio_Executivo_Aquario.pdf
 ├── requirements.txt
 └── .gitignore
 ```
