@@ -1,4 +1,4 @@
-# 🦈 Aquário Municipal — Análise de Dados com Python
+# Aquário Municipal — Análise de Dados com Python
 
 **Estudo de caso acadêmico simulado** · Ciência de Dados · Python · Pandas · Estatística
 
@@ -6,13 +6,13 @@ Projeto educacional desenvolvido em equipe (**Rodrigo, Danilo, Pamela e João**)
 
 > **Importante:** esta é uma simulação didática. Não se trata de auditoria realizada para um aquário real. Correlação estatística **não comprova causalidade**, nem confirma sozinha defeito em um equipamento.
 
-## 🎯 O problema e o objetivo da investigação
+## O problema e o objetivo da investigação
 
 O estudo apresenta um cenário simulado em que tubarões e organismos de recifes exibem sinais de alteração no bem-estar, como letargia e recusa alimentar. A equipe foi desafiada a investigar **três hipóteses**: problemas de alimentação/filtragem, redução do oxigênio associada ao aquecimento da água e possível influência do ruído provocado pela visitação.
 
 O objetivo foi **comparar essas hipóteses com dados**, identificar riscos por recinto e recomendar ações preventivas — e não declarar uma causa definitiva sem inspeções técnicas e avaliação veterinária.
 
-## 🔎 Como analisamos as informações
+## Como analisamos as informações
 
 Usamos **Python e Pandas** no Google Colab para carregar quatro fontes: **1.440 medições de qualidade da água, 180 registros diários de visitação, quatro cadastros de recintos e 208 ocorrências veterinárias**. Com `read_csv()` e `read_json()`, abrimos as tabelas; com `info()`, `isna()` e `describe()`, verificamos sua estrutura e fizemos a análise exploratória. Relacionamos os dados por **data** e **identificador do tanque** com `merge()`, aplicamos `cov()` e `corr()` e criamos visualizações com **Matplotlib e Seaborn**.
 
@@ -20,11 +20,11 @@ Usamos **Python e Pandas** no Google Colab para carregar quatro fontes: **1.440 
 
 **Como o problema foi encaminhado?** A análise orientou recomendações de inspeção dos chillers, reforço da oxigenação e dos alertas, monitoramento acústico e investigação complementar da filtragem. **Essas medidas foram propostas, não implementadas ou comprovadamente resolvidas neste estudo.**
 
-## 🎥 Vídeo de apresentação
+## Vídeo de apresentação
 
-[▶ Assistir à apresentação do projeto (MP4)](apresentacao/Video_Aquario_Municipal.mp4)
+[Assistir à apresentação do projeto (MP4)](apresentacao/Video_Aquario_Municipal.mp4)
 
-## 📊 Principais resultados
+## Principais resultados
 
 | Relação analisada | Correlação de Pearson |
 | --- | ---: |
@@ -34,7 +34,7 @@ Usamos **Python e Pandas** no Google Colab para carregar quatro fontes: **1.440 
 
 Os resultados apontam uma associação muito forte entre temperatura elevada e menor oxigenação no tanque dos tubarões, além de uma relação muito forte entre fluxo de visitantes e ruído. É necessário investigar os registros operacionais para identificar causas efetivas.
 
-## 📈 Visualizações
+## Visualizações
 
 ### 1. Heatmap — matriz de correlação no TQ-01
 ![Heatmap das variáveis físico-químicas](graficos/01_heatmap_correlacao.png)
@@ -60,15 +60,15 @@ As marcas vermelhas indicam os **limites mínimos biológicos específicos** de 
 
 **Descoberta:** a distribuição do oxigênio varia entre os tanques; foram identificadas 196 medições fora das faixas cadastradas, das quais 78 no TQ-02 e 56 no TQ-01. Cada recinto exige seus próprios limites de referência.
 
-## 📋 Relatório técnico
+## Relatório técnico
 
-[📄 Abrir relatório executivo em PDF](relatorio/Relatorio_Executivo_Aquario_SP.pdf) · [📝 Abrir versão Word (DOCX)](relatorio/Relatorio_Executivo_Aquario_SP.docx)
+[Abrir relatório executivo em PDF](relatorio/Relatorio_Executivo_Aquario_SP.pdf) · [Abrir versão Word (DOCX)](relatorio/Relatorio_Executivo_Aquario_SP.docx)
 
 Relatório da atividade disponibilizado em **PDF e Word**, com fonte Arial 12, os quatro gráficos e as respostas técnicas, preservando o modelo solicitado pelo professor.
 
-## 🧪 Notebook e metodologia
+## Notebook e metodologia
 
-[📓 Ver o notebook no GitHub](notebooks/Auditoria_Aquario_Python.ipynb) · [▶ Executar no Google Colab](https://colab.research.google.com/github/RodrigoCezarTech/aquario-data-analytics/blob/main/notebooks/Auditoria_Aquario_Python.ipynb)
+[Ver o notebook no GitHub](notebooks/Auditoria_Aquario_Python.ipynb) · [Executar no Google Colab](https://colab.research.google.com/github/RodrigoCezarTech/aquario-data-analytics/blob/main/notebooks/Auditoria_Aquario_Python.ipynb)
 
 - Leitura de dados `CSV` e `JSON` com Pandas
 - Estatística descritiva (`.describe()`), covariância (`.cov()`) e correlação de Pearson (`.corr()`)
@@ -80,7 +80,7 @@ O notebook busca os arquivos originais diretamente da fonte educacional, sem dup
 
 **Como executar:** abra o notebook no Google Colab e escolha **Ambiente de execução → Executar tudo**. O notebook carrega automaticamente as quatro bases diretamente do repositório original do professor (é necessário acesso à internet). Se os quatro arquivos estiverem na pasta local `dados/` ou na pasta de execução, eles serão utilizados em vez dos URLs. Para uso local, instale as dependências com `pip install -r requirements.txt`.
 
-## 🗂️ Estrutura do repositório
+## Estrutura do repositório
 
 ```text
 aquario-data-analytics/
@@ -101,13 +101,13 @@ aquario-data-analytics/
 └── .gitignore
 ```
 
-## 💡 Recomendações avaliadas no estudo
+## Recomendações avaliadas no estudo
 
 1. Investigar a capacidade e a redundância de refrigeração e examinar os registros dos chillers.
 2. Monitorar continuamente o oxigênio dissolvido e avaliar aeração suplementar automatizada.
 3. Atenuar a poluição sonora e distribuir melhor o fluxo de visitantes, mantendo a operação.
 
-## 📚 Créditos
+## Créditos
 
 - **Autores da equipe:** Rodrigo, Danilo, Pamela e João.
 - **Material de origem:** [Case Aquário — Prof. Luyz Chiavini](https://github.com/ChiaviniK/case-aquario-dados).
